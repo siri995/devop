@@ -1,1 +1,1 @@
-console.log("JavaScript Frontend v1");
+console.log("JavaScript Frontend v2 with login");
