@@ -1,1 +1,1 @@
-console.log("JS team changed frontend config");
+console.log("Unified frontend config");
